@@ -1,0 +1,12 @@
+package mysql
+  extra-lib-dirs: /opt/homebrew/opt/mysql-client/lib
+  extra-lib-dirs: /opt/homebrew/opt/openssl@3/lib
+  extra-lib-dirs: /opt/homebrew/lib
+  extra-include-dirs: /opt/homebrew/opt/mysql-client/include
+  extra-include-dirs: /opt/homebrew/opt/openssl@3/include
+  extra-include-dirs: /opt/homebrew/include
+
+package pcre-light
+  extra-lib-dirs: /opt/homebrew/lib
+  extra-include-dirs: /opt/homebrew/include
+

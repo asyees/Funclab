@@ -1,0 +1,23 @@
+cabal-version: >=1.10
+name: department-resources
+version: 0.1.0.0
+build-type: Simple
+
+executable department-resources
+  hs-source-dirs: app, src
+  main-is: Main.hs
+  other-modules:
+    Database.Model
+    Database.Operations
+    Database.Schema
+  build-depends:
+      base >=4.14 && <5
+    , mysql-simple >=0.4 && <0.6
+    , text >=1.2 && <2.1
+    , time >=1.9 && <2.1
+    , bytestring >=0.11 && <1.0
+    , aeson >=2.0 && <3.0
+    , containers >=0.6 && <0.7
+  default-language: Haskell2010
+  ghc-options: -Wall -Werror
+
