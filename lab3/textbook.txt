@@ -1,0 +1,16 @@
+Haskell is a purely functional programming language.  It was designed to be a practical functional programming language that is suitable for teaching, research, and application development.
+
+Functional programming is a programming paradigm that treats computation as the evaluation of mathematical functions.  In Haskell, functions are first-class citizens, meaning they can be passed as arguments to other functions, returned as values, and assigned to variables.
+
+The Haskell language features:
+- Strong static typing
+- Type inference
+- Lazy evaluation
+- Pattern matching
+- List comprehensions
+- Higher-order functions
+
+Haskell programs are written using a combination of functions, data types, and type classes.  Type classes provide a way to define interfaces that types can implement, allowing for polymorphism without inheritance.
+
+Learning Haskell can help programmers think differently about problem-solving.  The functional approach encourages immutability, referential transparency, and declarative programming styles.
+
