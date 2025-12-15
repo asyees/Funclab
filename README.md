@@ -22,8 +22,10 @@ cabal run department-resources
 Використання Cabal:
 cabal build --enable-executable-stripping
 Запуск
+
 одне ядро
 ./dist/build/my-project-exe/my-project-exe +RTS -N1 -RTS
+
 усі ядра
 ./dist/build/my-project-exe/my-project-exe +RTS -N -RTS
 
